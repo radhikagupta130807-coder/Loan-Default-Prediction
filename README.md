@@ -1,6 +1,6 @@
 # 🏦 CreditRisk AI: Loan Default Prediction & Underwriting System
 
-### 🚀 Live Demo: [CreditRisk AI Scoring App](https://streamlit.app)
+### 🚀 Live Demo: [CreditRisk AI Scoring App](https://creditrisk-underwriting-ai.streamlit.app/)
 
 ## 📌 Project Overview
 An end-to-end Machine Learning credit risk assessment system built using **Python, Scikit-Learn, SHAP, and Streamlit**. It evaluates applicant financial profiles to predict loan default probability, segment borrowers into risk tiers, and provide explainable underwriting recommendations.
